@@ -666,15 +666,28 @@ footer {
   font-family: 'Vazirmatn', sans-serif;
 }
 
-.faq-question:after {
-  content: '\002B';
-  font-size: 20px;
-  color: #777;
-  float: left;
+.icon-plus,
+.icon-minus {
+  stroke: var(--icon-color);
+  fill: none;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  transition: all 0.3s ease;
 }
 
-.faq-question.active:after {
-  content: '\2212';
+.icon-plus {
+  display: block;
+}
+.icon-minus {
+  display: none;
+}
+
+.faq-question.active .icon-plus {
+  display: none !important;
+}
+
+.faq-question.active .icon-minus {
+  display: block !important;
 }
 
 .faq-answer {
