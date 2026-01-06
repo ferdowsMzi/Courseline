@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سامانه آموزشی | صفحه اصلی</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <h1>دانشگاه شهید چمران اهواز</h1>
+        </div>
+        <nav>
+          <ul>
+            <li>
+              <a href="index.html">خانه</a>
+            </li>
+            <li>
+              <a href="courses.html">دوره‌ها</a>
+            </li>
+            <li>
+              <a href="professors.html">اساتید</a>
+            </li>
+            <li>
+              <a href="login.html">ورود/ثبت نام</a>
+            </li>
+            <li>
+              <button id="theme-toggle" aria-label="تغییر تم">
+                <img src="images/night-mode.png" alt="تغییر حالت شب و روز" />
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h2>به سامانه آموزشی دانشگاه خوش آمدید</h2>
+        <p>یادگیری جدیدترین مهارت‌ها با برترین اساتید دانشگاه</p>
+        <a href="courses.html" class="cta-button"> مشاهده دوره‌ها </a>
+      </section>
+      <section class="slider-container">
+        <div class="slider-wrapper">
+          <div class="slide active">
+            <img src="images/b1.jpg" alt="دوره برنامه نویسی" />
+            <div class="caption">بهترین دوره‌های مهندسی و علوم کامپیوتر</div>
+          </div>
+          <div class="slide">
+            <img src="images/b2.jpg" alt="مشاوره تحصیلی" />
+            <div class="caption">دوره‌های متنوع آموزشی امنیت شبکه</div>
+          </div>
+          <div class="slide">
+            <img src="images/b3.jpg" alt="منابع آموزشی" />
+            <div class="caption">مشاوره تحصیلی و کاری با برترین اساتید</div>
+          </div>
+        </div>
+
+        <button class="prev-btn" onclick="moveSlide(-1)">&#10095;</button>
+        <button class="next-btn" onclick="moveSlide(1)">&#10094;</button>
+      </section>
+
+      <section class="features container">
+        <div class="feature-box">
+          <h3>اساتید مجرب</h3>
+          <p>بهره‌گیری از بهترین اساتید کشور</p>
+        </div>
+        <div class="feature-box">
+          <h3>مدارک معتبر</h3>
+          <p>ارائه گواهی پایان دوره</p>
+        </div>
+        <div class="feature-box">
+          <h3>آموزش آنلاین</h3>
+          <p>دسترسی به کلاس‌ها در هر زمان</p>
+        </div>
+      </section>
+
+      <section
+        class="faq-section"
+        style="max-width: 800px; margin: 50px auto; padding: 0 20px"
+      >
+        <h2 style="text-align: center; margin-bottom: 30px">سوالات متداول</h2>
+        <div class="faq-item">
+          <button class="faq-question">
+            نحوه ثبت نام در دوره‌ها چگونه است؟
+          </button>
+          <div class="faq-answer">
+            <p>
+              برای ثبت‌نام کافی است وارد حساب کاربری خود شده و دوره مورد نظرتان
+              را انتخاب کنید. سپس روی دکمه "ثبت نام در دوره" کلیک کنید.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            چطور می‌توانم با اساتید، وقت مشاوره رزرو کنم؟
+          </button>
+          <div class="faq-answer">
+            <p>
+              از منوی اصلی به بخش "اساتید" بروید.، استاد مورد نظرتان را انتخاب
+              کرده و زمان‌های مشاوره خالی را مشاهده و رزرو کنید.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            تفاوت دوره‌های حضوری و آنلاین چیست؟
+          </button>
+          <div class="faq-answer">
+            <p>
+              در دوره‌های حضوری می‌توانید با اساتید، تعامل مستقیم داشته باشید.
+              دوره‌های آنلاین به صورت ویدیوهای ضبط شده یا وبینار زنده برگزار
+              می‌شوند و هزینه کمتری دارند.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>تمامی حقوق برای دانشگاه شهید چمران اهواز محفوظ است ©</p>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
